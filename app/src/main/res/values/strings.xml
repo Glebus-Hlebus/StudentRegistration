@@ -31,5 +31,33 @@
     <string name="error_terms">יש לאשר את תנאי השימוש</string>
     <string name="msg_fix_errors">יש לתקן את השדות המסומנים</string>
 
-    <string name="msg_saved">ההרשמה נשמרה בהצלחה</string>
+    <!-- Details screen -->
+    <string name="title_details">פרטי התלמיד</string>
+    <string name="details_first_name">שם פרטי: %1$s</string>
+    <string name="details_last_name">שם משפחה: %1$s</string>
+    <string name="details_email">אימייל: %1$s</string>
+    <string name="details_grade">כיתה: %1$s</string>
+    <string name="details_major">מגמה: %1$s</string>
+    <string name="details_notifications">קבלת התראות: %1$s</string>
+    <string name="details_terms">אישור תנאי שימוש: %1$s</string>
+    <string name="yes">כן</string>
+    <string name="no">לא</string>
+    <string name="btn_edit">עריכת פרטים</string>
+    <string name="btn_email">שליחת מייל</string>
+    <string name="btn_share">שיתוף פרטים</string>
+    <string name="missing_student_data">הפרטים לא התקבלו</string>
+
+    <!-- Edit screen -->
+    <string name="title_edit">עריכת פרטים</string>
+    <string name="btn_cancel">ביטול</string>
+    <string name="btn_save">שמור וחזור</string>
+    <string name="msg_updated">הפרטים עודכנו</string>
+
+    <!-- Email and share -->
+    <string name="email_subject">פרטי תלמיד</string>
+    <string name="choose_email_app">שליחת הפרטים במייל</string>
+    <string name="choose_share_app">שיתוף הפרטים</string>
+    <string name="student_details_template">שם פרטי: %1$s\nשם משפחה: %2$s\nאימייל: %3$s\nכיתה: %4$s\nמגמה: %5$s\nקבלת התראות: %6$s\nאישור תנאי שימוש: %7$s</string>
+    <string name="no_email_app">לא נמצאה אפליקציית מייל</string>
+    <string name="no_share_app">לא נמצאה אפליקציה לשיתוף</string>
 </resources>

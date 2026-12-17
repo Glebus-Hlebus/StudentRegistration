@@ -2,4 +2,11 @@
     <style name="Theme.RegistrationApp" parent="Theme.Material3.DayNight.NoActionBar">
         <item name="colorPrimary">@color/blue</item>
     </style>
+
+    <!-- One line on the details screen -->
+    <style name="DetailText">
+        <item name="android:textSize">18sp</item>
+        <item name="android:paddingTop">8dp</item>
+        <item name="android:paddingBottom">8dp</item>
+    </style>
 </resources>

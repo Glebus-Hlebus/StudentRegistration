@@ -1,5 +1,6 @@
 package com.example.registrationapp;
 
+import android.content.Intent;
 import android.content.SharedPreferences;
 import android.os.Bundle;
 import android.util.Patterns;
@@ -70,6 +71,13 @@ public class MainActivity extends AppCompatActivity {
         });
     }
 
+    // Coming back from the details screen: the details may have been edited there
+    @Override
+    protected void onRestart() {
+        super.onRestart();
+        loadStudent();
+    }
+
     private void register() {
         if (!validateForm()) {
             Toast.makeText(this, R.string.msg_fix_errors, Toast.LENGTH_SHORT).show();
@@ -87,7 +95,17 @@ public class MainActivity extends AppCompatActivity {
                 cbTerms.isChecked());
 
         saveStudent(student);
-        Toast.makeText(this, R.string.msg_saved, Toast.LENGTH_SHORT).show();
+
+        // Open the details screen and send all the details with the Intent
+        Intent intent = new Intent(this, DetailsActivity.class);
+        intent.putExtra("firstName", student.getFirstName());
+        intent.putExtra("lastName", student.getLastName());
+        intent.putExtra("email", student.getEmail());
+        intent.putExtra("grade", student.getGrade());
+        intent.putExtra("major", student.getMajor());
+        intent.putExtra("notifications", student.isNotifications());
+        intent.putExtra("terms", student.isTermsAccepted());
+        startActivity(intent);
     }
 
     // Checks every field and shows an error next to each wrong one.
