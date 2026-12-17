@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">הרשמת תלמיד</string>
+
+    <!-- Registration screen -->
+    <string name="title_registration">טופס הרשמה</string>
+    <string name="hint_first_name">שם פרטי</string>
+    <string name="hint_last_name">שם משפחה</string>
+    <string name="hint_email">אימייל</string>
+    <string name="label_grade">כיתה:</string>
+    <string name="grade_10">י׳</string>
+    <string name="grade_11">י״א</string>
+    <string name="grade_12">י״ב</string>
+    <string name="label_major">מגמה:</string>
+    <string-array name="majors">
+        <item>בחרו מגמה</item>
+        <item>הנדסת תוכנה</item>
+        <item>פיזיקה</item>
+        <item>ביולוגיה</item>
+    </string-array>
+    <string name="cb_notifications">אני רוצה לקבל התראות</string>
+    <string name="cb_terms">אני מאשר/ת את תנאי השימוש</string>
+    <string name="btn_register">הרשמה</string>
+
+    <!-- Errors -->
+    <string name="error_first_name">יש להזין שם פרטי</string>
+    <string name="error_last_name">יש להזין שם משפחה</string>
+    <string name="error_email_empty">יש להזין אימייל</string>
+    <string name="error_email_invalid">כתובת האימייל אינה תקינה</string>
+    <string name="error_grade">יש לבחור כיתה</string>
+    <string name="error_major">יש לבחור מגמה</string>
+    <string name="error_terms">יש לאשר את תנאי השימוש</string>
+    <string name="msg_fix_errors">יש לתקן את השדות המסומנים</string>
+
+    <string name="msg_saved">ההרשמה נשמרה בהצלחה</string>
+</resources>

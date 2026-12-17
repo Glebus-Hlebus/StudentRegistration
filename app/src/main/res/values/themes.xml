@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.RegistrationApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/blue</item>
+    </style>
+</resources>
